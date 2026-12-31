@@ -1,4 +1,4 @@
-# cosmetics-funnel-retention# Where do cosmetics shoppers drop off?
+# Where do cosmetics shoppers drop off?
 
 Funnel and retention analysis using Python, DuckDB (SQL) and Power BI.
 
